@@ -1,259 +1,64 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#111214">
-  <meta name="description" content="Подключение электрического оборудования в Туле и Тульской области. Монтаж, проверка и безопасный запуск бытового и коммерческого оборудования.">
-  <meta property="og:url" content="https://volt71.ru/services/equipment-connection/">
-  <link rel="canonical" href="https://volt71.ru/services/equipment-connection/">
-  <title>Подключение оборудования в Туле | ВОЛЬТ71</title>
-  <style>
-    :root {
-      --bg: #111214;
-      --panel: #1b1d20;
-      --text: #f4f4f4;
-      --muted: #b8bbc0;
-      --yellow: #f5c542;
-      --line: #33363b;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container {
-      width: min(1100px, calc(100% - 32px));
-      margin: 0 auto;
-    }
-    header {
-      border-bottom: 1px solid var(--line);
-      padding: 18px 0;
-    }
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-    .logo {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-    .logo span { color: var(--yellow); }
-    nav {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    nav a:hover,
-    .back:hover {
-      color: var(--yellow);
-    }
-    .hero {
-      padding: 68px 0 54px;
-    }
-    .back {
-      display: inline-block;
-      margin-bottom: 24px;
-      color: var(--yellow);
-      font-size: 14px;
-    }
-    .eyebrow {
-      color: var(--yellow);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 12px;
-    }
-    h1 {
-      max-width: 850px;
-      margin: 12px 0 20px;
-      font-size: clamp(34px, 6vw, 58px);
-      line-height: 1.1;
-    }
-    .hero p {
-      max-width: 720px;
-      color: var(--muted);
-      font-size: 18px;
-    }
-    .button {
-      display: inline-block;
-      margin-top: 18px;
-      padding: 14px 22px;
-      border-radius: 6px;
-      background: var(--yellow);
-      color: #171717;
-      font-weight: 800;
-    }
-    .button:hover { background: #ffd85e; }
-    section { padding: 42px 0; }
-    h2 {
-      margin: 0 0 22px;
-      font-size: clamp(26px, 4vw, 36px);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-    .card {
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: var(--panel);
-    }
-    .card h3 {
-      margin: 0 0 10px;
-      color: var(--yellow);
-      font-size: 19px;
-    }
-    .card p,
-    .card li {
-      color: var(--muted);
-    }
-    .card ul {
-      padding-left: 20px;
-      margin-bottom: 0;
-    }
-    .note {
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: var(--panel);
-      color: var(--muted);
-    }
-    .note strong { color: var(--yellow); }
-    .contact {
-      margin: 30px 0 60px;
-      padding: 34px;
-      border-radius: 12px;
-      background: #202226;
-      border: 1px solid var(--line);
-    }
-    .contact p { color: var(--muted); }
-    footer {
-      padding: 24px 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 14px;
-    }
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    @media (max-width: 650px) {
-      .grid { grid-template-columns: 1fr; }
-      .hero { padding-top: 44px; }
-      .contact { padding: 24px; }
-      nav { gap: 12px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111214">
+<meta name="description" content="Подключение электрического оборудования в Туле и Тульской области. Монтаж, проверка и безопасный запуск бытового и коммерческого оборудования.">
+<meta property="og:url" content="https://volt71.ru/services/equipment-connection/">
+<link rel="canonical" href="https://volt71.ru/services/equipment-connection/">
+<title>Подключение оборудования в Туле | ВОЛЬТ71</title>
+<style>
+:root{--bg:#111214;--panel:#1b1d20;--text:#f4f4f4;--muted:#b8bbc0;--yellow:#f5c542;--line:#33363b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1100px,calc(100% - 32px));margin:0 auto}
+header{border-bottom:1px solid var(--line);padding:18px 0}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800;letter-spacing:1px}.logo span{color:var(--yellow)}nav{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+nav a:hover,.back:hover{color:var(--yellow)}.hero{padding:68px 0 54px}.back{display:inline-block;margin-bottom:24px;color:var(--yellow);font-size:14px}
+.eyebrow{color:var(--yellow);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{max-width:850px;margin:12px 0 20px;font-size:clamp(34px,6vw,58px);line-height:1.1}.hero p{max-width:720px;color:var(--muted);font-size:18px}
+.button{display:inline-block;margin-top:18px;padding:14px 22px;border-radius:6px;background:var(--yellow);color:#171717;font-weight:800}.button:hover{background:#ffd85e}
+section{padding:42px 0}h2{margin:0 0 22px;font-size:clamp(26px,4vw,36px)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}.card h3{margin:0 0 10px;color:var(--yellow);font-size:19px}.card p,.card li{color:var(--muted)}
+.note{padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--muted)}.note strong{color:var(--yellow)}
+.contact{margin:30px 0 60px;padding:34px;border-radius:12px;background:#202226;border:1px solid var(--line)}.contact p{color:var(--muted)}
+footer{padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:44px}.contact{padding:24px}nav{gap:12px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Подключение оборудования","serviceType":"Электромонтажные работы","description":"Подключение электрического и бытового оборудования в Туле и Тульской области.","provider":{"@type":"Electrician","name":"ВОЛЬТ71","telephone":"+79398597149","url":"https://volt71.ru/"},"areaServed":[{"@type":"City","name":"Тула"},{"@type":"AdministrativeArea","name":"Тульская область"}],"url":"https://volt71.ru/services/equipment-connection/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://volt71.ru/"},{"@type":"ListItem","position":2,"name":"Услуги","item":"https://volt71.ru/#services"},{"@type":"ListItem","position":3,"name":"Подключение оборудования","item":"https://volt71.ru/services/equipment-connection/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какое оборудование подключаете?","acceptedAnswer":{"@type":"Answer","text":"Бытовая техника, варочные панели, духовые шкафы, вытяжки, коммерческое оборудование."}},{"@type":"Question","name":"Проверяете работу после подключения?","acceptedAnswer":{"@type":"Answer","text":"Да, проверяем соединения и работоспособность перед запуском."}},{"@type":"Question","name":"Можно заменить старое оборудование?","acceptedAnswer":{"@type":"Answer","text":"Да, выполняем демонтаж старого и подключение нового оборудования."}}]}]}
+</script>
 </head>
 <body>
-  <header>
-    <div class="container header-inner">
-      <a class="logo" href="../../index.html">ВОЛЬТ<span>71</span></a>
-      <nav>
-        <a href="../../index.html#services">Услуги</a>
-        <a href="../../index.html#about">О компании</a>
-        <a href="../../index.html#contact">Контакты</a>
-      </nav>
-    </div>
-  </header>
-  <main>
-    <div class="container hero">
-      <a class="back" href="../../index.html#services">← Все услуги</a>
-      <div class="eyebrow">Электромонтажные работы</div>
-      <h1>Подключение оборудования</h1>
-      <p>
-        Подключаем электрическое и бытовое оборудование с учётом требований
-        производителя, параметров сети и условий эксплуатации. Проверяем
-        соединения и работоспособность перед запуском.
-      </p>
-      <a class="button" href="../../index.html#contact">
-        Обсудить проект
-      </a>
-    </div>
-    <section>
-      <div class="container">
-        <h2>Что подключаем</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Бытовое оборудование</h3>
-            <p>Подключение варочных панелей, духовых шкафов, вытяжек и другой техники с учётом требований к электропитанию.</p>
-          </article>
-          <article class="card">
-            <h3>Электрические устройства</h3>
-            <p>Подключение оборудования к подготовленным линиям электроснабжения с проверкой соединений и защиты.</p>
-          </article>
-          <article class="card">
-            <h3>Замена и переподключение</h3>
-            <p>Демонтаж старого и подключение нового оборудования, проверка состояния кабелей и точек подключения.</p>
-          </article>
-          <article class="card">
-            <h3>Проверка работы</h3>
-            <p>Контроль подключения и проверка работоспособности оборудования после завершения электромонтажных работ.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section>
-      <div class="container">
-        <h2>Как проходит работа</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>01. Оценка задачи</h3>
-            <p>Уточняем тип оборудования, место установки и требования к электропитанию.</p>
-          </article>
-          <article class="card">
-            <h3>02. Подготовка</h3>
-            <p>Проверяем доступную линию, параметры подключения и необходимые защитные устройства.</p>
-          </article>
-          <article class="card">
-            <h3>03. Подключение</h3>
-            <p>Выполняем монтаж с соблюдением требований безопасности и производителя оборудования.</p>
-          </article>
-          <article class="card">
-            <h3>04. Контроль</h3>
-            <p>Проверяем соединения и работу оборудования в пределах выполненных работ.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section>
-      <div class="container">
-        <h2>Стоимость работ</h2>
-        <div class="note">
-          <strong>Стоимость работ</strong>
-          <p>Цена зависит от типа оборудования, сложности подключения, состояния электропроводки и необходимости подготовительных работ. Стоимость согласовывается до начала монтажа.</p>
-        </div>
-      </div>
-    </section>
-    <div class="container">
-      <div class="contact">
-        <h2>Нужно подключить оборудование?</h2>
-        <p>Расскажите, какое оборудование требуется подключить и где оно будет установлено. Поможем определить объём работ и согласовать дальнейшие действия.</p>
-        <a class="button" href="../../index.html#contact">Связаться с нами</a>
-      </div>
-    </div>
-  </main>
-  <footer>
-    <div class="container footer-inner">
-      <span>© ВОЛЬТ71 — Электромонтажные работы в Туле и Тульской области.</span>
-      <a href="../../index.html">На главную</a>
-    </div>
-  </footer>
+<header><div class="container header-inner"><a class="logo" href="../../index.html">ВОЛЬТ<span>71</span></a><nav><a href="../../index.html#services">Услуги</a><a href="../../index.html#about">О компании</a><a href="../../index.html#contact">Контакты</a></nav></div></header>
+<main>
+<div class="container hero">
+<a class="back" href="../../index.html#services">← Все услуги</a>
+<div class="eyebrow">Электромонтажные работы</div>
+<h1>Подключение оборудования</h1>
+<p>Подключаем электрическое и бытовое оборудование с учётом требований производителя, параметров сети и условий эксплуатации. Проверяем соединения и работоспособность перед запуском.</p>
+<a class="button" href="../../index.html#contact">Обсудить проект</a>
+</div>
+<section><div class="container"><h2>Что подключаем</h2><div class="grid">
+<article class="card"><h3>Бытовое оборудование</h3><p>Подключение варочных панелей, духовых шкафов, вытяжек и другой техники с учётом требований к электропитанию.</p></article>
+<article class="card"><h3>Электрические устройства</h3><p>Подключение оборудования к подготовленным линиям электроснабжения с проверкой соединений и защиты.</p></article>
+<article class="card"><h3>Замена и переподключение</h3><p>Демонтаж старого и подключение нового оборудования, проверка состояния кабелей и точек подключения.</p></article>
+<article class="card"><h3>Проверка работы</h3><p>Контроль подключения и проверка работоспособности оборудования после завершения электромонтажных работ.</p></article>
+</div></div></section>
+<section><div class="container"><h2>Как проходит работа</h2><div class="grid">
+<article class="card"><h3>01. Оценка задачи</h3><p>Уточняем тип оборудования, место установки и требования к электропитанию.</p></article>
+<article class="card"><h3>02. Подготовка</h3><p>Проверяем доступную линию, параметры подключения и необходимые защитные устройства.</p></article>
+<article class="card"><h3>03. Подключение</h3><p>Выполняем монтаж с соблюдением требований безопасности и производителя оборудования.</p></article>
+<article class="card"><h3>04. Контроль</h3><p>Проверяем соединения и работу оборудования в пределах выполненных работ.</p></article>
+</div></div></section>
+<section><div class="container"><h2>Стоимость работ</h2><div class="note"><strong>Стоимость работ</strong><p>Цена зависит от типа оборудования, сложности подключения, состояния электропроводки и необходимости подготовительных работ. Стоимость согласовывается до начала монтажа.</p></div></div></section>
+<section><div class="container"><h2>Частые вопросы</h2><div class="grid">
+<article class="card"><h3>Какое оборудование подключаете?</h3><p>Бытовая техника, варочные панели, духовые шкафы, вытяжки, коммерческое оборудование.</p></article>
+<article class="card"><h3>Проверяете работу после подключения?</h3><p>Да, проверяем соединения и работоспособность перед запуском.</p></article>
+<article class="card"><h3>Можно заменить старое оборудование?</h3><p>Да, выполняем демонтаж старого и подключение нового оборудования.</p></article>
+</div></div></section>
+<div class="container"><div class="contact"><h2>Нужно подключить оборудование?</h2><p>Расскажите, какое оборудование требуется подключить и где оно будет установлено. Поможем определить объём работ и согласовать дальнейшие действия.</p><a class="button" href="../../index.html#contact">Связаться с нами</a></div></div>
+</main>
+<footer><div class="container footer-inner"><span>© ВОЛЬТ71 — Электромонтажные работы в Туле и Тульской области.</span><a href="../../index.html">На главную</a></div></footer>
 </body>
 </html>
