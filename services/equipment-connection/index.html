@@ -6,15 +6,15 @@
   <meta name="theme-color" content="#111214">
   <meta name="description" content="Подключение электрического оборудования в Туле и Тульской области. Монтаж, проверка и безопасный запуск бытового и коммерческого оборудования.">
   <meta property="og:url" content="https://volt71.ru/services/equipment-connection/">
-<link rel="canonical" href="https://volt71.ru/services/equipment-connection/">
+  <link rel="canonical" href="https://volt71.ru/services/equipment-connection/">
   <title>Подключение оборудования в Туле | ВОЛЬТ71</title>
   <style>
     :root {
       --bg: #111214;
       --panel: #1b1d20;
-      --yellow: #f5c542;
       --text: #f4f4f4;
-      --muted: #a6a8ad;
+      --muted: #b8bbc0;
+      --yellow: #f5c542;
       --line: #33363b;
     }
     * { box-sizing: border-box; }
@@ -28,18 +28,19 @@
     }
     a { color: inherit; text-decoration: none; }
     .container {
-      width: min(1120px, calc(100% - 40px));
+      width: min(1100px, calc(100% - 32px));
       margin: 0 auto;
     }
     header {
       border-bottom: 1px solid var(--line);
-      padding: 20px 0;
+      padding: 18px 0;
     }
     .header-inner {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 24px;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
     }
     .logo {
       font-size: 24px;
@@ -49,126 +50,114 @@
     .logo span { color: var(--yellow); }
     nav {
       display: flex;
+      gap: 20px;
       flex-wrap: wrap;
-      gap: 24px;
       color: var(--muted);
       font-size: 14px;
     }
-    nav a:hover, .back:hover { color: var(--yellow); }
-    main { padding: 42px 0 80px; }
+    nav a:hover,
+    .back:hover {
+      color: var(--yellow);
+    }
+    .hero {
+      padding: 68px 0 54px;
+    }
     .back {
       display: inline-block;
-      margin-bottom: 34px;
-      color: var(--muted);
+      margin-bottom: 24px;
+      color: var(--yellow);
       font-size: 14px;
     }
     .eyebrow {
       color: var(--yellow);
-      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 2px;
       text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
     }
     h1 {
       max-width: 850px;
       margin: 12px 0 20px;
-      font-size: clamp(36px, 6vw, 64px);
-      line-height: 1.08;
-      letter-spacing: -1.5px;
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.1;
     }
-    h2 {
-      margin: 0 0 24px;
-      font-size: clamp(26px, 4vw, 36px);
-      line-height: 1.2;
-    }
-    h3 { margin: 0 0 12px; font-size: 19px; }
-    .intro {
-      max-width: 760px;
+    .hero p {
+      max-width: 720px;
       color: var(--muted);
       font-size: 18px;
     }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 28px;
-    }
     .button {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 48px;
-      padding: 13px 22px;
-      border: 1px solid var(--yellow);
+      display: inline-block;
+      margin-top: 18px;
+      padding: 14px 22px;
       border-radius: 6px;
       background: var(--yellow);
       color: #171717;
-      font-weight: 700;
-      transition: .2s;
+      font-weight: 800;
     }
-    .button:hover { background: #ffda68; }
-    .button.secondary {
-      background: transparent;
-      color: var(--yellow);
+    .button:hover { background: #ffd85e; }
+    section { padding: 42px 0; }
+    h2 {
+      margin: 0 0 22px;
+      font-size: clamp(26px, 4vw, 36px);
     }
-    .button.secondary:hover {
-      background: var(--yellow);
-      color: #171717;
-    }
-    section { margin-top: 76px; }
     .grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
     }
     .card {
-      padding: 26px;
+      padding: 24px;
       border: 1px solid var(--line);
       border-radius: 10px;
       background: var(--panel);
     }
-    .number {
-      margin-bottom: 18px;
+    .card h3 {
+      margin: 0 0 10px;
       color: var(--yellow);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1px;
+      font-size: 19px;
     }
-    .card p, .note p {
-      margin: 0;
+    .card p,
+    .card li {
       color: var(--muted);
     }
+    .card ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
     .note {
-      padding: 26px;
-      border-left: 3px solid var(--yellow);
-      border-radius: 0 8px 8px 0;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
       background: var(--panel);
+      color: var(--muted);
     }
     .note strong { color: var(--yellow); }
     .contact {
-      padding: 38px;
-      border: 1px solid var(--line);
+      margin: 30px 0 60px;
+      padding: 34px;
       border-radius: 12px;
-      background: var(--panel);
+      background: #202226;
+      border: 1px solid var(--line);
     }
-    .contact p {
-      max-width: 650px;
-      color: var(--muted);
-    }
+    .contact p { color: var(--muted); }
     footer {
-      padding: 26px 0;
+      padding: 24px 0;
       border-top: 1px solid var(--line);
       color: var(--muted);
-      font-size: 13px;
+      font-size: 14px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
     }
     @media (max-width: 650px) {
-      .container { width: min(100% - 28px, 1120px); }
-      .header-inner { align-items: flex-start; flex-direction: column; }
-      nav { gap: 14px; }
-      main { padding-top: 28px; }
       .grid { grid-template-columns: 1fr; }
-      .card, .contact { padding: 22px; }
-      section { margin-top: 56px; }
+      .hero { padding-top: 44px; }
+      .contact { padding: 24px; }
+      nav { gap: 12px; }
     }
   </style>
 </head>
@@ -178,93 +167,93 @@
       <a class="logo" href="../../index.html">ВОЛЬТ<span>71</span></a>
       <nav>
         <a href="../../index.html#services">Услуги</a>
-        <a href="../../index.html#about">О нас</a>
+        <a href="../../index.html#about">О компании</a>
         <a href="../../index.html#contact">Контакты</a>
       </nav>
     </div>
   </header>
-  <main class="container">
-    <a class="back" href="../../index.html#services">← Все услуги</a>
-    <div class="eyebrow">Электромонтажные работы</div>
-    <h1>Подключение оборудования</h1>
-    <p class="intro">
-      Подключаем электрическое и бытовое оборудование с учётом требований
-      производителя, параметров сети и условий эксплуатации. Проверяем
-      соединения и работоспособность перед запуском.
-    </p>
-    <div class="actions">
-      <a class="button" href="../../index.html#contact">Обсудить проект</a>
+  <main>
+    <div class="container hero">
+      <a class="back" href="../../index.html#services">← Все услуги</a>
+      <div class="eyebrow">Электромонтажные работы</div>
+      <h1>Подключение оборудования</h1>
+      <p>
+        Подключаем электрическое и бытовое оборудование с учётом требований
+        производителя, параметров сети и условий эксплуатации. Проверяем
+        соединения и работоспособность перед запуском.
+      </p>
+      <a class="button" href="../../index.html#contact">
+        Обсудить проект
+      </a>
     </div>
     <section>
-      <h2>Что подключаем</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="number">БЫТОВАЯ ТЕХНИКА</div>
-          <h3>Бытовое оборудование</h3>
-          <p>Подключение варочных панелей, духовых шкафов, вытяжек и другой техники с учётом требований к электропитанию.</p>
-        </article>
-        <article class="card">
-          <div class="number">ЭЛЕКТРООБОРУДОВАНИЕ</div>
-          <h3>Электрические устройства</h3>
-          <p>Подключение оборудования к подготовленным линиям электроснабжения с проверкой соединений и защиты.</p>
-        </article>
-        <article class="card">
-          <div class="number">ЗАМЕНА И ПЕРЕНОС</div>
-          <h3>Замена и переподключение</h3>
-          <p>Демонтаж старого и подключение нового оборудования, проверка состояния кабелей и точек подключения.</p>
-        </article>
-        <article class="card">
-          <div class="number">ПРОВЕРКА</div>
-          <h3>Проверка работы</h3>
-          <p>Контроль подключения и проверка работоспособности оборудования после завершения электромонтажных работ.</p>
-        </article>
-      </div>
-    </section>
-    <section>
-      <h2>Как проходит работа</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="number">ШАГ 01</div>
-          <h3>Оценка задачи</h3>
-          <p>Уточняем тип оборудования, место установки и требования к электропитанию.</p>
-        </article>
-        <article class="card">
-          <div class="number">ШАГ 02</div>
-          <h3>Подготовка</h3>
-          <p>Проверяем доступную линию, параметры подключения и необходимые защитные устройства.</p>
-        </article>
-        <article class="card">
-          <div class="number">ШАГ 03</div>
-          <h3>Подключение</h3>
-          <p>Выполняем монтаж с соблюдением требований безопасности и производителя оборудования.</p>
-        </article>
-        <article class="card">
-          <div class="number">ШАГ 04</div>
-          <h3>Контроль</h3>
-          <p>Проверяем соединения и работу оборудования в пределах выполненных работ.</p>
-        </article>
-      </div>
-    </section>
-    <section>
-      <div class="note">
-        <strong>Стоимость работ</strong>
-        <p>Цена зависит от типа оборудования, сложности подключения, состояния электропроводки и необходимости подготовительных работ. Стоимость согласовывается до начала монтажа.</p>
-      </div>
-    </section>
-    <section>
-      <div class="contact">
-        
-        <h2>Нужно подключить оборудование?</h2>
-        <p>Расскажите, какое оборудование требуется подключить и где оно будет установлено. Поможем определить объём работ и согласовать дальнейшие действия.</p>
-        <div class="actions">
-          <a class="button" href="../../index.html#contact">Связаться с нами</a>
-          
+      <div class="container">
+        <h2>Что подключаем</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Бытовое оборудование</h3>
+            <p>Подключение варочных панелей, духовых шкафов, вытяжек и другой техники с учётом требований к электропитанию.</p>
+          </article>
+          <article class="card">
+            <h3>Электрические устройства</h3>
+            <p>Подключение оборудования к подготовленным линиям электроснабжения с проверкой соединений и защиты.</p>
+          </article>
+          <article class="card">
+            <h3>Замена и переподключение</h3>
+            <p>Демонтаж старого и подключение нового оборудования, проверка состояния кабелей и точек подключения.</p>
+          </article>
+          <article class="card">
+            <h3>Проверка работы</h3>
+            <p>Контроль подключения и проверка работоспособности оборудования после завершения электромонтажных работ.</p>
+          </article>
         </div>
       </div>
     </section>
+    <section>
+      <div class="container">
+        <h2>Как проходит работа</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>01. Оценка задачи</h3>
+            <p>Уточняем тип оборудования, место установки и требования к электропитанию.</p>
+          </article>
+          <article class="card">
+            <h3>02. Подготовка</h3>
+            <p>Проверяем доступную линию, параметры подключения и необходимые защитные устройства.</p>
+          </article>
+          <article class="card">
+            <h3>03. Подключение</h3>
+            <p>Выполняем монтаж с соблюдением требований безопасности и производителя оборудования.</p>
+          </article>
+          <article class="card">
+            <h3>04. Контроль</h3>
+            <p>Проверяем соединения и работу оборудования в пределах выполненных работ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <h2>Стоимость работ</h2>
+        <div class="note">
+          <strong>Стоимость работ</strong>
+          <p>Цена зависит от типа оборудования, сложности подключения, состояния электропроводки и необходимости подготовительных работ. Стоимость согласовывается до начала монтажа.</p>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="contact">
+        <h2>Нужно подключить оборудование?</h2>
+        <p>Расскажите, какое оборудование требуется подключить и где оно будет установлено. Поможем определить объём работ и согласовать дальнейшие действия.</p>
+        <a class="button" href="../../index.html#contact">Связаться с нами</a>
+      </div>
+    </div>
   </main>
   <footer>
-    <div class="container">© ВОЛЬТ71 — Электромонтажные работы в Туле и Тульской области.</div>
+    <div class="container footer-inner">
+      <span>© ВОЛЬТ71 — Электромонтажные работы в Туле и Тульской области.</span>
+      <a href="../../index.html">На главную</a>
+    </div>
   </footer>
 </body>
 </html>
