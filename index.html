@@ -4,19 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Электромонтаж в Туле и Тульской области — ВОЛЬТ71</title>
-  <meta name="description" content="Профессиональный электромонтаж в Туле и Тульской области: частные дома, склады, коммерческие объекты. Проводка, электрощиты, освещение, розетки, подключение оборудования. ВОЛЬТ71.">
+  <title>ВОЛЬТ71 — электромонтаж в Туле и Тульской области</title>
+  <meta name="description" content="ВОЛЬТ71 — электромонтаж в Туле и Тульской области. Электропроводка, электрощиты, кабельные линии, освещение, розетки, подключение оборудования и полный электромонтаж домов, складов и коммерческих объектов.">
 
-  <link rel="canonical" href="https://volt71.ru/">
+  <meta name="yandex-verification" content="0c399e2856c52269" />
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#0f1114">
 
-  <meta property="og:locale" content="ru_RU">
+  <link rel="canonical" href="https://volt71.ru/">
+
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="ВОЛЬТ71">
-  <meta property="og:title" content="Электромонтаж в Туле и Тульской области — ВОЛЬТ71">
-  <meta property="og:description" content="Профессиональный электромонтаж для частных домов, складов и коммерческих объектов в Туле и области.">
+  <meta property="og:title" content="ВОЛЬТ71 — электромонтаж в Туле и Тульской области">
+  <meta property="og:description" content="Профессиональный электромонтаж для домов, складов и коммерческих объектов. От одной линии до полного электромонтажа.">
   <meta property="og:url" content="https://volt71.ru/">
+  <meta property="og:image" content="https://volt71.ru/images/WEBP_preview.webp">
+  <meta property="og:image:alt" content="Работа с электрическим щитом">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffb300'/%3E%3Cpath d='M36 7 18 36h12l-3 21 19-30H34z' fill='%230b0d10'/%3E%3C/svg%3E">
 
@@ -26,6 +30,146 @@
 
   <link rel="stylesheet" href="assets/style.css">
 
+  <style>
+    /* ===== Дополнения к общему style.css (hero с фото, логотип, меню, нижняя панель) ===== */
+
+    /* Логотип с иконкой */
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Телефон в шапке */
+    .phone {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: color .2s ease;
+    }
+    .phone:hover { color: var(--text); }
+
+    /* Кнопка меню (моб.) */
+    #menu {
+      display: none;
+      background: none;
+      border: 0;
+      color: var(--text);
+      font-size: 26px;
+      cursor: pointer;
+      padding: 8px;
+      line-height: 1;
+    }
+
+    /* Hero с фото */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.04fr .96fr;
+      gap: 62px;
+      align-items: center;
+    }
+    .hero-media {
+      height: 540px;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      background: #171b20;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-media:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.72));
+    }
+    .hero-label {
+      position: absolute;
+      z-index: 2;
+      left: 22px;
+      bottom: 20px;
+    }
+    .hero-label b { display: block; font-size: 25px; }
+    .hero-label b span { color: var(--accent); }
+    .hero-label em {
+      font-style: normal;
+      color: #bfc5cc;
+      font-size: 11px;
+    }
+
+    /* Нижняя мобильная панель */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      z-index: 60;
+      bottom: 0; left: 0; right: 0;
+      grid-template-columns: repeat(3, 1fr);
+      background: #080a0c;
+      border-top: 1px solid var(--line);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .mobile-bar a {
+      padding: 13px 3px;
+      text-align: center;
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .mobile-bar a:nth-child(2) {
+      background: var(--accent);
+      color: #111;
+    }
+
+    @media (max-width: 800px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero-media { height: 380px; }
+
+      .nav {
+        display: none;
+      }
+      .nav.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 66px;
+        left: 0; right: 0;
+        margin: 0;
+        padding: 18px;
+        gap: 0;
+        background: #0b0d10;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 16px 30px rgba(0,0,0,.28);
+      }
+      .nav.open a {
+        display: block;
+        padding: 15px 4px;
+        color: var(--text);
+        font-size: 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      .nav.open a:last-child { border-bottom: 0; }
+
+      .phone { display: none; }
+      #menu { display: block; margin-left: auto; }
+      .mobile-bar { display: grid; }
+      body { padding-bottom: 56px; }
+    }
+
+    /* Отступ для якорей под липкую шапку */
+    html { scroll-padding-top: 90px; }
+  </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,12 +177,23 @@
       {
         "@type": "Electrician",
         "name": "ВОЛЬТ71",
-        "url": "https://volt71.ru/",
+        "description": "Профессиональные электромонтажные работы в Туле и Тульской области для частных домов, складов и коммерческих объектов.",
         "telephone": "+79398597149",
-        "description": "Электромонтажные работы в Туле и Тульской области: частные дома, склады, коммерческие объекты.",
+        "url": "https://volt71.ru/",
         "areaServed": [
           { "@type": "City", "name": "Тула" },
           { "@type": "AdministrativeArea", "name": "Тульская область" }
+        ],
+        "knowsAbout": [
+          "электромонтаж",
+          "электропроводка",
+          "кабельные линии",
+          "электроснабжение",
+          "ремонт электрики",
+          "монтаж электрощитов",
+          "монтаж освещения",
+          "установка розеток и выключателей",
+          "подключение электрооборудования"
         ]
       },
       {
@@ -90,36 +245,67 @@
 
 <header>
   <div class="container header-inner">
-    <a class="logo" href="./">ВОЛЬТ<span>71</span></a>
-    <nav class="nav" aria-label="Основная навигация">
+    <a class="logo" href="./">
+      <img src="./images/tiny_volt71-icon-transparent-54w.webp" alt="" width="32" height="32">
+      ВОЛЬТ<span>71</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
       <a href="#services">Услуги</a>
       <a href="#about">О компании</a>
+      <a href="#process">Как работаем</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Контакты</a>
     </nav>
+
+    <a class="phone" href="tel:+79398597149">+7 (939) 859-71-49</a>
+
+    <button id="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">☰</button>
   </div>
 </header>
 
 <main>
 
+  <!-- HERO -->
   <section class="hero">
     <div class="container">
-      <div class="eyebrow">Электромонтажные работы · Тула и область</div>
+      <div class="hero-grid">
 
-      <h1>Электрика, на которую можно рассчитывать</h1>
+        <div>
+          <div class="eyebrow">Электромонтажные работы · Тула и область</div>
 
-      <p>
-        Профессиональный электромонтаж для частных домов, складов
-        и коммерческих объектов. От одной линии до полного
-        электромонтажа объекта.
-      </p>
+          <h1>Электрика, на которую можно рассчитывать</h1>
 
-      <div class="buttons">
-        <a class="btn btn-primary" href="#contact">Рассчитать стоимость</a>
-        <a class="btn btn-secondary" href="tel:+79398597149">Позвонить</a>
+          <p>
+            Профессиональный электромонтаж для частных домов, складов
+            и коммерческих объектов. От одной линии до полного
+            электромонтажа объекта.
+          </p>
+
+          <div class="buttons">
+            <a class="btn btn-primary" href="#contact">Рассчитать стоимость</a>
+            <a class="btn btn-secondary" href="tel:+79398597149">Позвонить</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="./images/WEBP_glavnaya_elektroshchit.webp"
+            alt="Работа с электрическим щитом"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <div class="hero-label">
+            <b>ВОЛЬТ<span>71</span></b>
+            <em>Тула · электромонтаж</em>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
+  <!-- ПРЕИМУЩЕСТВА -->
   <section>
     <div class="container">
       <div class="section-label">ВОЛЬТ71 · Тула · электромонтаж</div>
@@ -143,6 +329,7 @@
     </div>
   </section>
 
+  <!-- УСЛУГИ (11 карточек, пути к картинкам исправлены) -->
   <section id="services">
     <div class="container">
       <div class="section-label">Услуги</div>
@@ -155,7 +342,7 @@
       <div class="services-grid">
 
         <a class="service-card" href="services/wiring/">
-          <img src="assets/img/services/wiring.webp" alt="Проводка и кабельные линии" loading="lazy">
+          <img src="./images/WEBP_uslugi-wiring-cable.webp" alt="Проводка и кабельные линии" loading="lazy">
           <div class="service-card-body">
             <h3>Проводка и кабельные линии</h3>
             <p>Прокладка кабеля, линии питания, группы и подключение.</p>
@@ -163,7 +350,7 @@
         </a>
 
         <a class="service-card" href="services/electrical-panels/">
-          <img src="assets/img/services/electrical-panels.webp" alt="Электрощиты" loading="lazy">
+          <img src="./images/WEBP_uslugi-electrical-panels.webp" alt="Электрощиты" loading="lazy">
           <div class="service-card-body">
             <h3>Электрощиты</h3>
             <p>Сборка, монтаж, подключение, маркировка и организация.</p>
@@ -171,7 +358,7 @@
         </a>
 
         <a class="service-card" href="services/lighting/">
-          <img src="assets/img/services/lighting.webp" alt="Освещение" loading="lazy">
+          <img src="./images/WEBP_uslugi-lighting.webp" alt="Освещение" loading="lazy">
           <div class="service-card-body">
             <h3>Освещение</h3>
             <p>Внутренний и наружный свет, группы управления.</p>
@@ -179,7 +366,7 @@
         </a>
 
         <a class="service-card" href="services/sockets-switches/">
-          <img src="assets/img/services/sockets-switches.webp" alt="Розетки и выключатели" loading="lazy">
+          <img src="./images/WEBP_uslugi-sockets-switches.webp" alt="Розетки и выключатели" loading="lazy">
           <div class="service-card-body">
             <h3>Розетки и выключатели</h3>
             <p>Монтаж и подключение новых и существующих.</p>
@@ -187,7 +374,7 @@
         </a>
 
         <a class="service-card" href="services/equipment-connection/">
-          <img src="assets/img/services/equipment-connection.webp" alt="Подключение оборудования" loading="lazy">
+          <img src="./images/WEBP_uslugi-equipment-connection.webp" alt="Подключение оборудования" loading="lazy">
           <div class="service-card-body">
             <h3>Подключение оборудования</h3>
             <p>Питание бытового и коммерческого оборудования.</p>
@@ -195,7 +382,7 @@
         </a>
 
         <a class="service-card" href="services/power-supply/">
-          <img src="assets/img/services/power-supply.webp" alt="Электроснабжение" loading="lazy">
+          <img src="./images/WEBP_uslugi-power-supply.webp" alt="Электроснабжение" loading="lazy">
           <div class="service-card-body">
             <h3>Электроснабжение</h3>
             <p>Питание объекта, распределение нагрузок и линий.</p>
@@ -203,7 +390,7 @@
         </a>
 
         <a class="service-card" href="services/repair-modernization/">
-          <img src="assets/img/services/repair-modernization.webp" alt="Ремонт и модернизация" loading="lazy">
+          <img src="./images/WEBP_uslugi-repair-modernization.webp" alt="Ремонт и модернизация" loading="lazy">
           <div class="service-card-body">
             <h3>Ремонт и модернизация</h3>
             <p>Замена участков, добавление линий и групп.</p>
@@ -211,7 +398,7 @@
         </a>
 
         <a class="service-card" href="services/complete-electrical-installation/">
-          <img src="assets/img/services/complete-electrical-installation.webp" alt="Комплексный электромонтаж" loading="lazy">
+          <img src="./images/WEBP_uslugi-complete-electrical-installation.webp" alt="Комплексный электромонтаж" loading="lazy">
           <div class="service-card-body">
             <h3>Комплексный электромонтаж</h3>
             <p>От кабеля и щита до света и финальной проверки.</p>
@@ -219,7 +406,7 @@
         </a>
 
         <a class="service-card" href="services/house-electrical/">
-          <img src="assets/img/services/house-electrical.webp" alt="Электрика в частном доме" loading="lazy">
+          <img src="./images/WEBP_nachalo_chastny_dom.webp" alt="Электрика в частном доме" loading="lazy">
           <div class="service-card-body">
             <h3>Электрика в частном доме</h3>
             <p>Полный электромонтаж дома или отдельные работы.</p>
@@ -227,7 +414,7 @@
         </a>
 
         <a class="service-card" href="services/warehouse-electrical/">
-          <img src="assets/img/services/warehouse-electrical.webp" alt="Электрика на складе" loading="lazy">
+          <img src="./images/WEBP_nachalo_sklad.webp" alt="Электрика на складе" loading="lazy">
           <div class="service-card-body">
             <h3>Электрика на складе</h3>
             <p>Кабельные линии, освещение, щиты и оборудование.</p>
@@ -235,7 +422,7 @@
         </a>
 
         <a class="service-card" href="services/commercial-electrical/">
-          <img src="assets/img/services/commercial-electrical.webp" alt="Электромонтаж коммерческих помещений" loading="lazy">
+          <img src="./images/WEBP_nachalo_ofis.webp" alt="Электромонтаж коммерческих помещений" loading="lazy">
           <div class="service-card-body">
             <h3>Коммерческие помещения</h3>
             <p>Магазины, офисы, торговые и складские помещения.</p>
@@ -246,6 +433,7 @@
     </div>
   </section>
 
+  <!-- ПОЧЕМУ ВОЛЬТ71 -->
   <section id="about">
     <div class="container">
       <div class="section-label">Почему ВОЛЬТ71</div>
@@ -283,7 +471,8 @@
     </div>
   </section>
 
-  <section>
+  <!-- ПРОЦЕСС -->
+  <section id="process">
     <div class="container">
       <div class="section-label">Процесс</div>
       <h2>От заявки до готовой электрики</h2>
@@ -333,7 +522,8 @@
     </div>
   </section>
 
-  <section>
+  <!-- FAQ -->
+  <section id="faq">
     <div class="container">
       <div class="section-label">FAQ</div>
       <h2>Частые вопросы</h2>
@@ -372,6 +562,7 @@
     </div>
   </section>
 
+  <!-- КОНТАКТЫ -->
   <section id="contact">
     <div class="container">
       <div class="section-label">Контакты</div>
@@ -394,33 +585,40 @@
           </p>
         </div>
 
-        <form class="contact-form" action="https://formsubmit.co/your-email@volt71.ru" method="POST">
-          <input type="hidden" name="_subject" value="Заявка с сайта ВОЛЬТ71">
+        <form class="contact-form" action="https://formsubmit.co/info.volt71@mail.ru" method="POST">
+          <input type="hidden" name="_subject" value="Новая заявка ВОЛЬТ71">
+          <input type="hidden" name="_next" value="https://volt71.ru/">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="_template" value="table">
 
           <label>
             Ваше имя
-            <input type="text" name="name" required placeholder="Как к вам обращаться">
+            <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться">
           </label>
 
           <label>
-            Телефон
-            <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__">
+            Телефон*
+            <input type="tel" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__">
           </label>
 
           <label>
             Что нужно сделать?
-            <textarea name="message" required placeholder="Коротко опишите объект и задачу. Можно указать город или район."></textarea>
+            <textarea name="message" rows="4" placeholder="Например: электрика в доме 140 м², нужен щит и проводка"></textarea>
           </label>
 
           <button type="submit" class="btn btn-primary">Отправить заявку</button>
+
+          <p style="color:var(--muted);font-size:12px;margin:0;">
+            Нажимая кнопку, вы соглашаетесь с
+            <a href="./privacy.html" target="_blank" rel="noopener" style="color:var(--accent);">политикой обработки персональных данных</a>.
+          </p>
         </form>
 
       </div>
     </div>
   </section>
 
+  <!-- CTA -->
   <section class="cta">
     <div class="container">
       <div class="section-label">ВОЛЬТ71 / ТУЛА</div>
@@ -447,6 +645,55 @@
     </div>
   </div>
 </footer>
+
+<!-- Нижняя мобильная панель -->
+<div class="mobile-bar" aria-label="Быстрые действия">
+  <a href="#contact">Расчёт</a>
+  <a href="tel:+79398597149">Позвонить</a>
+  <a href="#services">Услуги</a>
+</div>
+
+<script>
+  const menu = document.getElementById('menu');
+  const nav = document.getElementById('nav');
+
+  function closeMenu() {
+    nav.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+    menu.setAttribute('aria-label', 'Открыть меню');
+    menu.textContent = '☰';
+  }
+
+  function openMenu() {
+    nav.classList.add('open');
+    menu.setAttribute('aria-expanded', 'true');
+    menu.setAttribute('aria-label', 'Закрыть меню');
+    menu.textContent = '×';
+  }
+
+  menu?.addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (nav.classList.contains('open')) closeMenu(); else openMenu();
+  });
+
+  document.querySelectorAll('#nav a').forEach(function (link) {
+    link.addEventListener('click', closeMenu);
+  });
+
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('open') && !nav.contains(e.target) && e.target !== menu) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 800) closeMenu();
+  });
+</script>
 
 </body>
 </html>
