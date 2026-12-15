@@ -1,71 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://volt71.ru/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
   <url>
     <loc>https://volt71.ru/services/house-electrical/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
   <url>
     <loc>https://volt71.ru/services/warehouse-electrical/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
   <url>
     <loc>https://volt71.ru/services/commercial-electrical/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
   <url>
     <loc>https://volt71.ru/services/electrical-panels/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
   <url>
     <loc>https://volt71.ru/services/wiring/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
   <url>
     <loc>https://volt71.ru/services/lighting/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-    <url>
+  <url>
     <loc>https://volt71.ru/services/sockets-switches/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://volt71.ru/services/equipment-connection/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://volt71.ru/services/power-supply/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://volt71.ru/services/repair-modernization/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://volt71.ru/services/complete-electrical-installation/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
-
+  <url>
+    <loc>https://volt71.ru/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
 </urlset>
