@@ -179,7 +179,34 @@
       .contact { padding: 24px; }
       nav { gap: 12px; }
     }
-  </style>
+  
+/* ВОЛЬТ71: таблица цен */
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.price-table th,
+.price-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.price-table th {
+  background: var(--panel);
+  color: var(--yellow);
+  font-weight: 700;
+}
+.price-table td {
+  color: var(--text);
+}
+.price-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -384,6 +411,8 @@
       </div>
     </section>
     
+
+<section class="prices-section"><div class="container"><h2>Цены на услуги</h2><p class="lead">Ориентировочные расценки. Точная стоимость согласовывается после обсуждения задачи и осмотра объекта.</p><table class="price-table"><thead><tr><th>Работа</th><th>Стоимость</th></tr></thead><tbody><tr><td>Электрика в студии до 30 м² (черновая)</td><td>от 50 000 ₽</td></tr><tr><td>Электрика в 1-комнатной квартире</td><td>от 60 000 ₽</td></tr><tr><td>Электрика в частном доме под ключ</td><td>от 30 000 ₽</td></tr><tr><td>Электрика в офисе (до 20 точек)</td><td>от 25 000 ₽</td></tr></tbody></table><p style="color:var(--muted);font-size:14px;margin:14px 0 0;">Цены указаны как ориентир и не являются публичной офертой.</p></div></section>
 <section class="seo-details" aria-labelledby="seo-details-title"><div class="container"><h2 id="seo-details-title">Что может входить в комплексный электромонтаж</h2><p>Комплекс формируется под конкретный объект: учитываются назначение помещений, состав оборудования, планировка и согласованный объём работ.</p><ul><li>Обсуждение задач и определение состава электромонтажных работ.</li><li>Прокладка кабельных линий и организация электрических групп.</li><li>Монтаж и подключение распределительного щита.</li><li>Установка розеток, выключателей и осветительных приборов.</li><li>Подключение предусмотренного оборудования и проверка выполненных работ.</li></ul><p>Перед началом работ уточняются исходные условия объекта, состав задачи и ожидаемый результат. Объём и стоимость согласовываются до выполнения работ.</p></div></section>
 <section>
       <div class="container">

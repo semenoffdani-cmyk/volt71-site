@@ -193,7 +193,34 @@
       .contact { padding: 24px; }
       nav { gap: 12px; }
     }
-  </style>
+  
+/* ВОЛЬТ71: таблица цен */
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.price-table th,
+.price-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.price-table th {
+  background: var(--panel);
+  color: var(--yellow);
+  font-weight: 700;
+}
+.price-table td {
+  color: var(--text);
+}
+.price-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -422,6 +449,8 @@
       </div>
     </section>
     
+
+<section class="prices-section"><div class="container"><h2>Цены на услуги</h2><p class="lead">Ориентировочные расценки. Точная стоимость согласовывается после обсуждения задачи и осмотра объекта.</p><table class="price-table"><thead><tr><th>Работа</th><th>Стоимость</th></tr></thead><tbody><tr><td>Установка розетки</td><td>от 400 ₽/шт</td></tr><tr><td>Установка выключателя</td><td>от 400 ₽/шт</td></tr><tr><td>Перенос розетки</td><td>от 1 600 ₽/шт</td></tr><tr><td>Замена существующей розетки</td><td>от 300 ₽/шт</td></tr></tbody></table><p style="color:var(--muted);font-size:14px;margin:14px 0 0;">Цены указаны как ориентир и не являются публичной офертой.</p></div></section>
 <section class="seo-details" aria-labelledby="seo-details-title"><div class="container"><h2 id="seo-details-title">Что важно при установке розеток и выключателей</h2><p>Расположение и подключение точек выбираются с учётом планировки, назначения помещения, расположения мебели и подключаемых электроприборов.</p><ul><li>Установка новых розеток и выключателей.</li><li>Замена существующих электроточек.</li><li>Перенос точек при изменении планировки или назначении помещения.</li><li>Подготовка отдельных линий для соответствующих нагрузок.</li><li>Проверка подключения и состояния доступных соединений.</li></ul><p>Перед началом работ уточняются исходные условия объекта, состав задачи и ожидаемый результат. Объём и стоимость согласовываются до выполнения работ.</p></div></section>
 <section>
       <div class="container">

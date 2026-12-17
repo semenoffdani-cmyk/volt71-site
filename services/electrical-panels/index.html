@@ -193,7 +193,34 @@
       .contact { padding: 24px; }
       nav { gap: 12px; }
     }
-  </style>
+  
+/* ВОЛЬТ71: таблица цен */
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.price-table th,
+.price-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.price-table th {
+  background: var(--panel);
+  color: var(--yellow);
+  font-weight: 700;
+}
+.price-table td {
+  color: var(--text);
+}
+.price-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -421,6 +448,8 @@
       </div>
     </section>
     
+
+<section class="prices-section"><div class="container"><h2>Цены на услуги</h2><p class="lead">Ориентировочные расценки. Точная стоимость согласовывается после обсуждения задачи и осмотра объекта.</p><table class="price-table"><thead><tr><th>Работа</th><th>Стоимость</th></tr></thead><tbody><tr><td>Сборка щита до 12 модулей</td><td>от 6 000 ₽</td></tr><tr><td>Сборка щита до 24 модулей</td><td>от 9 000 ₽</td></tr><tr><td>Сборка щита до 36 модулей</td><td>от 13 000 ₽</td></tr><tr><td>Установка автомата 1П</td><td>от 600 ₽/шт</td></tr></tbody></table><p style="color:var(--muted);font-size:14px;margin:14px 0 0;">Цены указаны как ориентир и не являются публичной офертой.</p></div></section>
 <section class="seo-details" aria-labelledby="seo-details-title"><div class="container"><h2 id="seo-details-title">Что входит в работы с электрощитом</h2><p>Состав щита определяется схемой электроснабжения, количеством групп, расчётными нагрузками и характеристиками подключаемого оборудования.</p><ul><li>Оценка существующей схемы и состава электрических групп.</li><li>Подбор и установка аппаратов защиты в соответствии с проектными решениями.</li><li>Организация и маркировка отходящих линий.</li><li>Монтаж, подключение или модернизация распределительного щита.</li><li>Проверка соединений и соответствия выполненной сборки согласованной схеме.</li></ul><p>Перед началом работ уточняются исходные условия объекта, состав задачи и ожидаемый результат. Объём и стоимость согласовываются до выполнения работ.</p></div></section>
 <section>
       <div class="container">
