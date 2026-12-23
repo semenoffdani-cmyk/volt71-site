@@ -1111,7 +1111,7 @@ footer{ background:#080a0c; color:#fff; }
         <input name="name" autocomplete="name" placeholder="Как к вам обращаться">
       </label>
       <label>Телефон*
-        <input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+\-\s\(\)]{10,}" placeholder="+7 (___) ___-__-__">
+        <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__">
       </label>
       <label>Что нужно сделать?
         <textarea name="message" rows="4" placeholder="Например: электрика в доме 140 м², нужен щит и проводка"></textarea>
@@ -1239,9 +1239,50 @@ window.addEventListener('resize', function(){
     }, 6000);
   }
 
+  // Маска телефона: приводит 8..., 7..., 9... и просто цифры к +7 (XXX) XXX-XX-XX
+  var phone = document.querySelector('input[name="phone"]');
+  if (phone) {
+    var formatPhone = function (value) {
+      var digits = value.replace(/\D/g, '');
+      if (digits.startsWith('8') || digits.startsWith('7')) digits = digits.slice(1);
+      digits = digits.slice(0, 10);
+      if (!digits) return '';
+      var res = '+7';
+      if (digits.length > 0) res += ' (' + digits.slice(0, 3);
+      if (digits.length >= 3) res += ')';
+      if (digits.length > 3) res += ' ' + digits.slice(3, 6);
+      if (digits.length > 6) res += '-' + digits.slice(6, 8);
+      if (digits.length > 8) res += '-' + digits.slice(8, 10);
+      return res;
+    };
+
+    phone.addEventListener('input', function () {
+      var formatted = formatPhone(phone.value);
+      phone.value = formatted;
+      if (formatted === '+7') phone.value = '';
+    });
+
+    phone.addEventListener('focus', function () {
+      if (!phone.value) phone.value = '+7 (';
+    });
+
+    phone.addEventListener('blur', function () {
+      var digits = phone.value.replace(/\D/g, '');
+      if (digits.startsWith('8') || digits.startsWith('7')) digits = digits.slice(1);
+      if (digits.length < 10) phone.value = '';
+    });
+  }
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     var data = new FormData(form);
+
+    var phoneDigits = (data.get('phone') || '').replace(/\D/g, '');
+    if (phoneDigits.startsWith('8') || phoneDigits.startsWith('7')) phoneDigits = phoneDigits.slice(1);
+    if (phoneDigits.length < 10) {
+      showToast('Введите телефон полностью: +7 (___) ___-__-__', 'error');
+      return;
+    }
 
     var text = '🔔 Новая заявка с сайта VOLT71\n\n' +
       '👤 Имя: ' + (data.get('name') || '—') + '\n' +
