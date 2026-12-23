@@ -1249,16 +1249,13 @@ window.addEventListener('resize', function(){
 
     showToast('Отправляем заявку…', 'success');
 
-    fetch(BOTGATE_URL, {
+        fetch(PROXY_URL, {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json',
-        'Authorization': 'Bearer ' + BOTGATE_API_KEY
+        'Content-Type': 'application/json'
       },
       body: JSON.stringify({
-        chat_id: CHAT_ID,
-        text: text,
-        parse_mode: 'HTML'
+        text: text
       })
     })
       .then(function (response) {
