@@ -1106,11 +1106,12 @@ footer{ background:#080a0c; color:#fff; }
     </div>
 
     <form class="form" id="leadForm">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
       <label>Имя
         <input name="name" autocomplete="name" placeholder="Как к вам обращаться">
       </label>
       <label>Телефон*
-        <input name="phone" type="tel" required autocomplete="tel" placeholder="+7 (___) ___-__-__">
+        <input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+\-\s()]{10,}" placeholder="+7 (___) ___-__-__">
       </label>
       <label>Что нужно сделать?
         <textarea name="message" rows="4" placeholder="Например: электрика в доме 140 м², нужен щит и проводка"></textarea>
@@ -1249,13 +1250,14 @@ window.addEventListener('resize', function(){
 
     showToast('Отправляем заявку…', 'success');
 
-        fetch(PROXY_URL, {
+    fetch(PROXY_URL, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({
-        text: text
+        text: text,
+        website: data.get('website') || ''
       })
     })
       .then(function (response) {
